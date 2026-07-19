@@ -110,17 +110,17 @@ export default function PostCard({ post, onEdit, onDelete }: Props) {
         </div>
 
         {/* アクション */}
-        <div className="flex-shrink-0 flex gap-1 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-within:opacity-100 transition-opacity">
+        <div className="flex-shrink-0 flex gap-1.5 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-within:opacity-100 transition-opacity">
           <button
             onClick={() => onEdit(post)}
             aria-label="この記録を編集"
-            className="p-2 rounded-lg text-gray-400 hover:text-indigo-500 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 active:scale-95 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
+            className="p-2.5 rounded-lg text-gray-400 hover:text-indigo-500 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 active:scale-95 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
             <Pencil className="w-4 h-4" />
           </button>
           <button
             onClick={() => onDelete(post.id)}
             aria-label="この記録を削除"
-            className="p-2 rounded-lg text-gray-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 active:scale-95 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-red-400">
+            className="p-2.5 rounded-lg text-gray-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 active:scale-95 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-red-400">
             <Trash2 className="w-4 h-4" />
           </button>
         </div>

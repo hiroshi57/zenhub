@@ -112,7 +112,7 @@ export default function PostForm({ onSave, onClose, initial }: Props) {
           </div>
 
           {/* プラットフォーム・日時 */}
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label className="text-xs font-medium text-gray-500 dark:text-gray-400 mb-1 block">プラットフォーム</label>
               <select
